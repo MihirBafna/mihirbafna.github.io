@@ -52,6 +52,11 @@ a, table.table a {
   }
 }
 
+// Links that stay clickable but read as ordinary text
+a.plain-link, a.plain-link:hover {
+  color: var(--global-text-color);
+}
+
 figure, img {
   max-width: 90vw;
 }
