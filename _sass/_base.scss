@@ -8,6 +8,16 @@ p, h1, h2, h3, h4, h5, h6, em, div, li, span, strong {
   color: var(--global-text-color);
 }
 
+// Serif display type for titles and section headings
+h1, h2, .post-title, .navbar-brand {
+  font-family: var(--global-serif-font);
+  color: var(--global-heading-color);
+  letter-spacing: -0.01em;
+}
+h1 span, h2 span {
+  color: inherit;
+}
+
 h1{
   font-size: 2rem;
 }
