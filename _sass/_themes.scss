@@ -2,24 +2,27 @@
  * Themes
  ******************************************************************************/
  
+// Warm ivory background, near-black text, pink (light) / coral (dark) accent
 :root {
-  --global-bg-color: #{$white-color};
-  --global-code-bg-color: #{$code-bg-color-light};
-  --global-text-color: #{$black-color};
-  --global-text-color-light: #{$grey-color};
-  --global-theme-color: #{$pink-color};
-  --global-theme-color-light: #{$pink-color-light};
-  --global-footer-bg-trans: #{rgba($pink-color, 0.65)};
-  --global-hover-color: #{$pink-color};
-  --global-footer-bg-color: #{$grey-color-dark};
-  --global-footer-text-color: #{$grey-color-light};
-  --global-footer-link-color: #{$white-color};
-  --global-distill-app-color: #{$grey-color};
-  --global-divider-color: rgba(0,0,0,.1);
-  --global-card-bg-color: #{$white-color};
-  --global-card-text-color: #{$grey-color-dark};
-  --global-computer-inner-color: #fafafa;
-  --global-computer-outer-color: #{$grey-color};
+  --global-bg-color: #FAF9F5;
+  --global-code-bg-color: #F0EEE6;
+  --global-text-color: #141413;
+  --global-text-color-light: #141413;
+  --global-theme-color: #FF4D6D;
+  --global-theme-color-light: #FCE3E0;
+  --global-footer-bg-trans: rgba(250, 249, 245, 0.85);
+  --global-hover-color: #FF4D6D;
+  --global-footer-bg-color: #141413;
+  --global-footer-text-color: #141413;
+  --global-footer-link-color: #FAF9F5;
+  --global-distill-app-color: #87867F;
+  --global-divider-color: rgba(20, 20, 19, .12);
+  --global-card-bg-color: #FFFFFF;
+  --global-card-text-color: #141413;
+  --global-computer-inner-color: #F6F4F1;
+  --global-computer-outer-color: #B4B4B4;
+  --global-heading-color: #141413;
+  --global-serif-font: "Merriweather", "Charter", "Iowan Old Style", "Palatino Linotype", Georgia, serif;
 
   .fa-sun {
     display : none;
@@ -38,22 +41,24 @@
 }
 
 html[data-theme='dark'] {
-  --global-bg-color: #{$grey-color-dark};
-  --global-code-bg-color: #{$code-bg-color-dark};
-  --global-text-color: #{$grey-color-light};
-  --global-text-color-light: #{$grey-color-light};
-  --global-theme-color: #{$cyan-color};
-  --global-theme-color-light: #{$light-cyan-color};
-  --global-footer-bg-trans: #{rgba($cyan-color, 0.65)};
-  --global-hover-color: #{$cyan-color};
-  --global-footer-bg-color: #{$grey-color-light};
-  --global-footer-text-color: #{$white-color};
-  --global-footer-link-color: #{$black-color};
-  --global-distill-app-color: #{$grey-color-light};
-  --global-divider-color: #424246;
-  --global-card-bg-color: #{$grey-900};
-  --global-computer-inner-color: #37474F;
-  --global-computer-outer-color: #546E7A;
+  --global-bg-color: #2B2A28;
+  --global-code-bg-color: #363532;
+  --global-text-color: #D9D7CE;
+  --global-text-color-light: #9C9A92;
+  --global-theme-color: #FF7B72;
+  --global-theme-color-light: #4A2626;
+  --global-footer-bg-trans: rgba(43, 42, 40, 0.85);
+  --global-hover-color: #FF7B72;
+  --global-footer-bg-color: #141413;
+  --global-footer-text-color: #9C9A92;
+  --global-footer-link-color: #FAF9F5;
+  --global-distill-app-color: #9C9A92;
+  --global-divider-color: rgba(250, 249, 245, .14);
+  --global-card-bg-color: #363532;
+  --global-card-text-color: #D9D7CE;
+  --global-computer-inner-color: #363532;
+  --global-computer-outer-color: #545454;
+  --global-heading-color: #FAF9F5;
 
   .fa-sun {
     padding-left: 10px;
